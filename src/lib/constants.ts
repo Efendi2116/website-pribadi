@@ -4,7 +4,7 @@ export const site = {
   handle: "@S4N3F3ND1",
   role: "Design Engineer & Creative Developer",
   shortRole: "Design Engineer",
-  location: "Jakarta, Indonesia",
+  location: "West Kalimantan, Indonesia",
   timezone: "GMT+7",
   email: "efendi2116@gmail.com",
   url: "https://efendi2116.dev",
