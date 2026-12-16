@@ -7,7 +7,7 @@ import { WorkBrowser } from "@/components/site/work-browser";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected projects by Arka Wardhana — design systems, realtime dashboards, creative coding tools, and full-stack products.",
+    "Selected projects by Muhammad Efendi — design systems, realtime dashboards, creative coding tools, and full-stack products.",
 };
 
 export default async function WorkPage() {
