@@ -70,9 +70,11 @@ export function HeroArt() {
               }}
             />
             <div className="absolute inset-[6px] grid place-items-center rounded-full bg-card/85 backdrop-blur-sm">
-              <span className="text-gradient font-mono text-3xl font-bold tracking-tight">
-                ME
-              </span>
+              <img
+                src="/foto-profil.jpg"
+                alt="Foto Muhammad Efendi"
+                className="h-full w-full rounded-full object-cover"
+              />
             </div>
           </div>
           <p className="mt-6 max-w-[12rem] text-center font-mono text-[11px] leading-relaxed tracking-wide text-muted-foreground uppercase">

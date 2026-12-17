@@ -31,11 +31,20 @@ import { SectionHeading } from "@/components/site/section-heading";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Arka Wardhana is a design engineer and creative developer in Bandung, Indonesia, building interfaces where systems meet play.",
+    "Muhammad Efendi is a design engineer and creative developer in Bandung, Indonesia, building interfaces where systems meet play.",
 };
 
-const principleIcons = { gem: Gem, layers: Layers, zap: Zap, heart: Heart } as const;
-const skillIcons = { palette: Palette, code: Code, sparkles: Sparkles } as const;
+const principleIcons = {
+  gem: Gem,
+  layers: Layers,
+  zap: Zap,
+  heart: Heart,
+} as const;
+const skillIcons = {
+  palette: Palette,
+  code: Code,
+  sparkles: Sparkles,
+} as const;
 const skillAccents = ["iris", "cyan", "magenta"] as const;
 
 const bio = [
@@ -92,9 +101,11 @@ export default function AboutPage() {
                   }}
                 >
                   <div className="grain-overlay" />
-                  <span className="text-gradient relative font-mono text-5xl font-bold tracking-tight">
-                    ME
-                  </span>
+                  <img
+                    src="/foto-profil.jpg"
+                    alt="Foto Muhammad Efendi"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
                 </div>
                 <dl className="divide-y divide-border">
                   {facts.map((fact) => (
@@ -265,8 +276,9 @@ export default function AboutPage() {
                 Let&apos;s make something worth the detail.
               </h2>
               <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-                I take on a few projects at a time. If you are building something
-                that deserves real craft, I would love to hear about it.
+                I take on a few projects at a time. If you are building
+                something that deserves real craft, I would love to hear about
+                it.
               </p>
             </div>
             <Link
